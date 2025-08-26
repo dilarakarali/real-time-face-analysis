@@ -21,7 +21,3 @@ val/
 test/
 archive/
 
-# İndirilen model dosyaları veya loglar
-/yolo/
-/deepface/
-/convnext/
