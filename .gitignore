@@ -1,0 +1,27 @@
+# Python cache dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal ortam klasörleri
+venv/
+env/
+.env
+
+# Veri ve Büyük Dosyalar
+*.mp4
+*.zip
+*.avi
+*.mov
+
+# Eğitim/Test veri klasörleri (genellikle çok büyük olurlar)
+train/
+val/
+test/
+archive/
+
+# İndirilen model dosyaları veya loglar
+/yolo/
+/deepface/
+/convnext/

@@ -1,0 +1,18 @@
+version: '3'
+services:
+  yolo:
+    image: video_player
+    container_name: video_player_container
+    volumes:
+      - ./videos:/app/videos
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - /home/${USER}/.Xauthority:/root/.Xauthority:rw
+    environment:
+      - DISPLAY=$DISPLAY
+      - XSOCK=/tmp/.X11-unix
+      - XAUTH=/tmp/.docker.xauth
+    devices:
+      - /dev/snd:/dev/snd
+      - /dev/dri:/dev/dri
+    working_dir: /app
+    entrypoint: "python3 /app/yolo_simple.py"
